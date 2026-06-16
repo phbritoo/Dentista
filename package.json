@@ -36,7 +36,7 @@
     "br-mask": "0.0.8",
     "cordova-android": "^8.0.0",
     "core-js": "^2.5.4",
-    "firebase": "^6.6.0",
+    "firebase": "^12.14.0",
     "font-awesome": "^4.7.0",
     "hammerjs": "^2.0.8",
     "rxjs": "^6.5.3",
